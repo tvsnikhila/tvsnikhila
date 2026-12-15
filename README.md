@@ -22,41 +22,53 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tvsnikhila/real-time-distributed-messaging-system">Real-Time Messaging System</a></h3>
+      <h3>Real-Time Messaging System</h3>
       <p>Real-time messaging backend with JWT-authenticated WebSockets, Redis Pub/Sub for message brokering and PostgreSQL for persistence, with retries and delivery-state tracking.</p>
       <p><code>Java</code> <code>Spring Boot</code> <code>WebSockets</code> <code>Redis</code> <code>PostgreSQL</code> <code>Docker</code></p>
+      <p><a href="https://github.com/tvsnikhila/real-time-distributed-messaging-system"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tvsnikhila/url-shortener-service">URL Shortener Service</a></h3>
+      <h3>URL Shortener Service</h3>
       <p>REST API with Base62 short codes, a Redis cache-aside layer in front of an indexed MySQL table, link expiry, and JUnit and Postman tests.</p>
       <p><code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>MySQL</code> <code>JUnit</code> <code>Docker</code></p>
+      <p><a href="https://github.com/tvsnikhila/url-shortener-service"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tvsnikhila/app-idea-interpreter">AI App Idea Interpreter</a></h3>
+      <h3>AI App Idea Interpreter</h3>
       <p>Turns plain-language app ideas into validated technical specs using the OpenAI API, and automatically repairs malformed LLM output.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>OpenAI API</code> <code>Pydantic</code> <code>pytest</code></p>
+      <p><a href="https://github.com/tvsnikhila/app-idea-interpreter"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tvsnikhila/BizIntel">BizIntel: BI &amp; Analytics Platform</a></h3>
+      <h3>BizIntel: BI &amp; Analytics Platform</h3>
       <p>End-to-end business intelligence platform: an automated ETL pipeline cleans messy CSV/Excel files into a PostgreSQL star schema, served through a FastAPI API to React dashboards with sales forecasting, customer segmentation, anomaly detection and explainable recommendations. 158 tests, 94.5% coverage.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>scikit-learn</code> <code>Docker</code></p>
+      <p><a href="https://github.com/tvsnikhila/BizIntel"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tvsnikhila/Engage_AI">Engage AI</a></h3>
+      <h3>Engage AI</h3>
       <p>Mood-based productivity assistant that suggests what to do next from your mood, exam schedule and tasks, with a gamified progress dashboard (XP, streaks) and an AI mood coach powered by Google Gemini.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Gemini API</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/tvsnikhila/Engage_AI"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/tvsnikhila/Krishi-Sakhi">Krishi Sakhi</a></h3>
+      <h3>Krishi Sakhi</h3>
       <p>AI farming assistant for Kerala farmers with English/Malayalam voice translation, farm profiles, AI crop advisories and activity logging.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Genkit</code> <code>Google AI</code></p>
+      <p><a href="https://github.com/tvsnikhila/Krishi-Sakhi"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
   </tr>
 </table>
 
-**More repositories:** [PrimeStock](https://github.com/tvsnikhila/PrimeStock) · [Hotel Management System](https://github.com/tvsnikhila/hotel-management-system) · [SIH](https://github.com/tvsnikhila/SIH)
+<p align="center"><b>More repositories</b></p>
+
+<p align="center">
+  <a href="https://github.com/tvsnikhila/PrimeStock"><img src="https://img.shields.io/badge/PrimeStock-B39DDB?style=for-the-badge&logo=github&logoColor=3E1F5C" alt="PrimeStock"></a>
+  <a href="https://github.com/tvsnikhila/hotel-management-system"><img src="https://img.shields.io/badge/Hotel_Management_System-9575CD?style=for-the-badge&logo=github&logoColor=white" alt="Hotel Management System"></a>
+  <a href="https://github.com/tvsnikhila/SIH"><img src="https://img.shields.io/badge/SIH-7E57C2?style=for-the-badge&logo=github&logoColor=white" alt="SIH"></a>
+</p>
 
 ## 🏆 Achievements & certifications
 
