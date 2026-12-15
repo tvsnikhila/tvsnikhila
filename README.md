@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/tvsnikhila"><img src="https://img.shields.io/badge/LinkedIn-tvsnikhila-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:tvsnikhila@gmail.com"><img src="https://img.shields.io/badge/Email-tvsnikhila%40gmail.com-14204A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open_to-SWE_Internships-5CE1E6?style=for-the-badge&labelColor=14204A" alt="Open to SWE internships">
+  <a href="https://www.linkedin.com/in/nikhila-tvs-534378366"><img src="https://img.shields.io/badge/LinkedIn-Nikhila_TVS-7E57C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:tvsnikhila@gmail.com"><img src="https://img.shields.io/badge/Email-tvsnikhila%40gmail.com-5B2A86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-SWE_Internships-B39DDB?style=for-the-badge&labelColor=3E1F5C" alt="Open to SWE internships">
 </p>
 
-## 👩‍💻 About me
+## 💜 About me
 
 I'm a Computer Science undergraduate at **Manipal Institute of Technology, Bengaluru** (2024–2028) who enjoys the backend side of software: APIs, data stores and the plumbing that keeps systems fast and reliable.
 
@@ -17,7 +17,7 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 - 🤖 I use AI tools to move faster, and review and validate everything they produce
 - ♟️ Off-screen, I volunteer at FIDE-rated rapid chess tournaments at MIT Bengaluru
 
-## 🚀 Featured projects
+## 🔮 Featured projects
 
 <table>
   <tr>
@@ -64,7 +64,7 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 |---|---|
 | 💡 **Argonyx Hackathon**, RV University | Built an AI outfit recommendation assistant in a 4-member team |
 | 🧩 **150+ DSA problems** | Solved on LeetCode and GeeksforGeeks |
-| 🟩 **NVIDIA DGX Training** (MAHE) | Kubernetes, GPU computing, LLMs |
+| 🟪 **NVIDIA DGX Training** (MAHE) | Kubernetes, GPU computing, LLMs |
 | ☕ **Fundamentals of Java Programming** | Board Infinity (Coursera) |
 | ☁️ **Azure Fundamentals** | Microsoft (Coursera) |
 
