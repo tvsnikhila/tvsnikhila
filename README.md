@@ -37,9 +37,24 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
       <p><code>Python</code> <code>FastAPI</code> <code>OpenAI API</code> <code>Pydantic</code> <code>pytest</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/tvsnikhila/BizIntel">BizIntel: BI &amp; Analytics Platform</a></h3>
+      <p>End-to-end business intelligence platform: an automated ETL pipeline cleans messy CSV/Excel files into a PostgreSQL star schema, served through a FastAPI API to React dashboards with sales forecasting, customer segmentation, anomaly detection and explainable recommendations. 158 tests, 94.5% coverage.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>scikit-learn</code> <code>Docker</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/tvsnikhila/Engage_AI">Engage AI</a></h3>
+      <p>Mood-based productivity assistant that suggests what to do next from your mood, exam schedule and tasks, with a gamified progress dashboard (XP, streaks) and an AI mood coach powered by Google Gemini.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Gemini API</code> <code>JavaScript</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/tvsnikhila/Krishi-Sakhi">Krishi Sakhi</a></h3>
+      <p>AI farming assistant for Kerala farmers with English/Malayalam voice translation, farm profiles, AI crop advisories and activity logging.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Genkit</code> <code>Google AI</code></p>
+    </td>
+  </tr>
 </table>
-
-**Also built:** 🌾 [**Krishi Sakhi**](https://github.com/tvsnikhila/Krishi-Sakhi): an AI farming assistant for Kerala farmers with English/Malayalam voice translation, farm profiles, AI crop advisories and activity logging. <code>Next.js</code> <code>TypeScript</code> <code>Genkit</code> <code>Google AI</code>
 
 **More repositories:** [PrimeStock](https://github.com/tvsnikhila/PrimeStock) · [Hotel Management System](https://github.com/tvsnikhila/hotel-management-system) · [SIH](https://github.com/tvsnikhila/SIH)
 
